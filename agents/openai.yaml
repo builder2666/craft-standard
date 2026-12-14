@@ -1,0 +1,7 @@
+interface:
+  display_name: "Craft Standard · 匠造规范"
+  short_description: "制作前集中提问并确认方案，按原始需求逐项验收成果并独立复查"
+  default_prompt: "使用 $craft-standard 处理本次制作任务，先核对上下文，集中提问并在复述方案获确认后执行。"
+
+policy:
+  allow_implicit_invocation: true
